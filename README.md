@@ -79,7 +79,7 @@
 |---|---|---|---|
 | [**MACROSS**](https://github.com/abjsky1/main_project_back) | 화주의 운송 조건과 물류기업 역량을 대조해 최적 운송사를 추천하는 B2B 물류 매칭 플랫폼 (팀) | 조건 등록 응답 **6.3분 → 94ms**, 후보 조회 1+2N회 → 1회 | Java, Spring Boot, JPA, Redis, React |
 | [**RoboParking**](https://github.com/rngustmd/RoboParking) | 물류창고 AMR 관제 로직(작업 배정·경로 탐색·동선 충돌 방지)을 주차 도메인에 적용한 관제 시뮬레이션 (개인) | 업무 서버와 판단 엔진 분리 설계 | Spring Boot, FastAPI, React, Flutter |
-| [**차곡**](https://github.com/jaeui777/main_project_python) | YOLO·OCR로 번호판을 인식해 입출차를 관리하는 스마트 주차 관제 플랫폼 (팀) | 여러 프레임 투표로 번호 확정, ONNX 변환 | Python, YOLO, OCR, Spring Boot |
+| [**차곡**](https://github.com/jaeui777/main_project_python) | CCTV 영상에서 YOLO·OCR로 번호판을 인식해 입출차와 주차 정산·결제까지 관리하는 스마트 주차 관제 플랫폼 (팀) | 번호판 OCR **27.8% → 83.4%**, 탐지 mAP50 0.976, 차마다 실시간 확정, 토스 결제 연동 | Python, YOLO, PaddleOCR, ONNX, Spring Boot, Flutter |
 | [**delivery-kpi-analysis**](https://github.com/rngustmd/delivery-kpi-analysis) | 이커머스 주문 9.5만 건으로 배송 지연 원인을 분석하고 KPI 리포트를 자동화 (개인) | 지연이 배송 구간·거리에서 생김을 확인, 11개 시트 리포트 자동 생성 | Python, pandas, Excel |
 
 <br>
